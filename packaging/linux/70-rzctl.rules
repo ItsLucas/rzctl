@@ -1,0 +1,5 @@
+# Razer Blade 16 RZ09-0581x / SO6120 EC USB device.
+# Install before 73-seat-late.rules so systemd-logind applies the active-session ACL.
+# rzctl claims only vendor interface 2 and must not detach HID interfaces 0 or 1.
+# This deliberately does not grant /dev/port access for mailbox operations.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="1532", ATTR{idProduct}=="f003", MODE:="0660", TAG+="uaccess"

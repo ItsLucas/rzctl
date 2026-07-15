@@ -1,0 +1,16 @@
+/target/
+*.jsonl
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+inpoutx64.dll
+inpout32.dll
+*.bin
+*.cap
+*.exe
+*.hex
+*.pdb
+*.rom
+*.sys
